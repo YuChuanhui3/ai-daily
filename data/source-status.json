@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T10:41:35.980924Z",
+  "generated_at": "2026-12-14T11:26:32.383073Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 262,
-      "duration_ms": 3929,
+      "item_count": 257,
+      "duration_ms": 3632,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 435,
+      "duration_ms": 225,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 29,
-      "duration_ms": 207,
+      "duration_ms": 796,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 361,
+      "duration_ms": 405,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 344,
+      "duration_ms": 402,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181275,
+      "duration_ms": 180968,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -54,23 +54,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 635,
+      "duration_ms": 299,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3007,
-      "duration_ms": 1881,
+      "item_count": 3002,
+      "duration_ms": 1547,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 67,
-      "duration_ms": 602,
+      "item_count": 45,
+      "duration_ms": 494,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5315,
+      "duration_ms": 5728,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1028,
+      "duration_ms": 31610,
       "error": null
     },
     {
@@ -94,24 +94,24 @@
       "site_name": "AI HOT",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3432,
+      "duration_ms": 2054,
       "error": null
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "ok": true,
-      "item_count": 122,
-      "duration_ms": 1147,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 9222,
+      "error": "HTTPSConnectionPool(host='newsnow.busiyi.world', port=443): Max retries exceeded with url: /api/s?id=36kr (Caused by ResponseError('too many 500 error responses'))"
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "ok": true,
       "partial_failures": 0,
-      "item_count": 20,
-      "duration_ms": 1495,
+      "item_count": 0,
+      "duration_ms": 1307,
       "error": null,
       "feed_count": 1,
       "effective_feed_count": 1,
@@ -121,15 +121,18 @@
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 12,
+  "successful_sites": 11,
   "failed_sites": [
     "iris",
-    "aihubtoday"
+    "aihubtoday",
+    "newsnow"
   ],
-  "zero_item_sites": [],
-  "fetched_raw_items": 4736,
-  "items_before_topic_filter": 2966,
-  "items_in_24h": 249,
+  "zero_item_sites": [
+    "opmlrss"
+  ],
+  "fetched_raw_items": 4562,
+  "items_before_topic_filter": 1937,
+  "items_in_24h": 224,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -137,7 +140,9 @@
     "effective_feed_total": 1,
     "ok_feeds": 1,
     "failed_feeds": [],
-    "zero_item_feeds": [],
+    "zero_item_feeds": [
+      "https://juejin.cn/rss"
+    ],
     "skipped_feeds": [],
     "replaced_feeds": [],
     "feeds": [
@@ -148,8 +153,8 @@
         "feed_url": "https://juejin.cn/rss",
         "effective_feed_url": "https://juejin.cn/rss",
         "ok": true,
-        "item_count": 20,
-        "duration_ms": 1495,
+        "item_count": 0,
+        "duration_ms": 1307,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -178,6 +183,6 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-13"
+    "generated_date_utc": "2026-12-14"
   }
 }
